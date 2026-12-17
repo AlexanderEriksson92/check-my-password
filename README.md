@@ -23,6 +23,7 @@ cd check-my-password
    (e.g. to your Desktop). This file is **not** included in the repo,
    since it's large and contains leaked credential data that shouldn't
    be redistributed through Git.
+   The script has been tested with the torrent (684 MiB) downloaded from https://crackstation.net/crackstation-wordlist-password-cracking-dictionary.htm
 3. Open `check-password.py` and update the `WORDLIST_PATH` variable
    near the bottom of the file so it points to wherever you saved your
    wordlist file.
